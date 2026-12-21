@@ -44,7 +44,7 @@ print(f"Lowercase letters: {lower_letter_count}")
 print(f"Digits: {digit_count}")
 print(f"Special characters: {special_char_count}")
 
-longest_streak = 1 if classification != "Empty Password" else 0
+longest_streak = 1 if length > 0 else 0
 index = 0
 current_streak = 1
 while (index+1) < length:
@@ -62,3 +62,26 @@ while (index+1) < length:
 has_repetition = longest_streak > 2
 print(f"Longest repetition streak: {longest_streak}")
 print(f"Has repetition: {has_repetition}")
+
+
+longest_sequence = 1 if digit_count > 0 else 0
+current_sequence = 1 if not only_letters else 0
+index = 0
+while (index+1) < length:
+    if password[index+1].isdigit() and password[index].isdigit():
+        if (int(password[index])+1) == int(password[index+1]):
+            current_sequence +=1
+        else:
+            current_sequence = 1
+            
+        if current_sequence > longest_sequence:
+            longest_sequence = current_sequence
+
+    else: 
+        current_sequence = 1
+
+    index+=1
+
+has_sequence = longest_sequence > 2 
+print(f"Longest sequence: {longest_sequence}")
+print(f"Has sequence: {has_sequence}")
