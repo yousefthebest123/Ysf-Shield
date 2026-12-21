@@ -6,14 +6,13 @@ meets_min_length = length >= MIN_LENGTH
 print(f"The length of the password is: {length}")
 print(f"Data Type: {type(password)}")
 print(f"Meets min requirements: {meets_min_length}")
-classification = ""
 if length == 0:
     classification = "Empty Password"
-elif length < 7:
+elif length <= 7:
     classification = "Very Short"
-elif length < 11:
+elif length <= 11:
     classification = "Short"
-elif length < 15:
+elif length <= 15:
     classification = "Acceptable length"
 else:
     classification = "Long"
