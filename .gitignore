@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Private data
+logs/
+data/
+reports/
+*.log
+*.db
+
+# Editor settings
+.vscode/
