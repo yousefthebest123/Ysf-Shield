@@ -44,7 +44,7 @@ print(f"Lowercase letters: {lower_letter_count}")
 print(f"Digits: {digit_count}")
 print(f"Special characters: {special_char_count}")
 
-longest_streak = 0
+longest_streak = 1 if classification != "Empty Password" else 0
 index = 0
 current_streak = 1
 while (index+1) < length:
